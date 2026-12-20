@@ -150,6 +150,7 @@ Open designs with published files (PCB, BOM, STL or detailed build guide).
 | :--- | :--- |
 | [MeshCore One](https://github.com/Avi0n/MeshCoreOne) ![GitHub Repo stars](https://img.shields.io/github/stars/Avi0n/MeshCoreOne?style=social)<br>![GitHub last commit](https://img.shields.io/github/last-commit/Avi0n/MeshCoreOne) | Native Swift client for iOS, iPadOS and macOS. (AI code) |
 | [PommeCore](https://github.com/mbedworth/PommeCore) ![GitHub Repo stars](https://img.shields.io/github/stars/mbedworth/PommeCore?style=social)<br>![GitHub last commit](https://img.shields.io/github/last-commit/mbedworth/PommeCore) | SwiftUI companion app for Apple platforms. |
+| [SwiftMesh](https://github.com/submarine89/SwiftMesh) | Native MeshCore companion app for iPhone, iPad and Mac. |
 
 ### Desktop
 
